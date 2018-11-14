@@ -1,0 +1,3 @@
+## Browser Addons
+
+Currently, Reminiscence doesn't have an official browser addon. But, there is a third party experimental addon developed by [Alec Papierniak](https://nordicdev.io/) is available at [Firefox addon store](https://addons.mozilla.org/en-US/firefox/addon/add-to-reminiscence/). Source of the addon is available at [gitlab](https://gitlab.com/NordicDev/AddToReminiscence). For any query related to the addon user can contact the dev.
