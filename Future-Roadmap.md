@@ -4,16 +4,16 @@
 
 - [x] Provide an option to change headless browsers for PDF/PNG generation.
 
-- [ ] Provide token-based authentication which will help in developing browser addons or mobile applications
+- [X] Provide token-based authentication which will help in developing browser addons or mobile applications
 
 - [ ] Monitor/archive selected links periodically
 
 - [ ] Support multi-word tagging
 
-- [ ] Support for text annotation
+- [X] Support for text annotation
 
 - [ ] Provide browser addons
 
-- [ ] Document API 
+- [X] Document API 
 
 - [ ] Add support for WARC format
